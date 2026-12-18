@@ -12,8 +12,9 @@ Ce que c'est :
 - Des skills perso dans ~/.claude/skills/, qui appellent la CLI.
 - Le brain est proactif : il rappelle, pré-mâche, remplit tout seul. Je ne dis jamais « note ça ».
  
-Arborescence cible
- 
+**Arborescence cible**
+
+``` 
 README.md                     règles d'écriture du brain
 me.md                         qui je suis, mon style, mes horaires, mes outils
 knowledge/reflexes.md         règles toujours actives (injectées à chaque session)
@@ -29,6 +30,7 @@ tempo/                        temps presté (si je saisis mes heures)
 notes/                        notes brutes à reclasser
 state/                        marqueurs techniques (ignoré par git)
 bin/                          la CLI + les hooks
+```
  
 Fichier ticket, sections fixes dans cet ordre : en-tête (# KEY — titre, projet, statut Jira, branche, session), ## Prochaine action, ## En attente de (qui · quoi · depuis quand), ## Checklist post-merge, ## Liens, ## Handoffs, ## Historique (3 lignes max par jour).
  
@@ -62,7 +64,7 @@ Questions à me poser (une par une, adapte l'ordre)
 11. Mes 5 à 10 règles « toujours » / « jamais » : elles deviennent reflexes.md.
 12. Les textes que je réécris souvent : ils deviennent des templates.
  
-Garde-fous
+**Garde-fous**
  
 - Rien dans les repos de projet : tout va sous ~/.brain ou ~/.claude (plans, reviews, fichiers de travail compris).
 - Aucun commentaire Jira, worklog, merge, push sur une branche partagée ou déploiement sans mon « ok » explicite dans le même message. Jamais de prod en écriture.
@@ -70,7 +72,7 @@ Garde-fous
 - Accès base de données : lecture seule, et seulement avec mon accord.
 - Tests unittest (stdlib) pour la CLI, surtout le parsing des fichiers ticket et du journal. Écritures de fichiers atomiques. Journal jamais réécrit.
 
-Back-Up
+**Back-Up**
 
 - Idéalement le "brain" doit être sauvegardé journalièrement dans un dossier de mon OneDrive.
  
