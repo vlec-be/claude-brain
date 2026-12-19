@@ -16,6 +16,7 @@ I want to build myself a complete "brain": a personal memory shared across all m
 
 ```
 README.md                     brain writing rules
+README.html                   HTML version of a readme, with the rules and hat least an ow-to-use section
 me.md                         who I am, my style, my schedule, my tools
 knowledge/reflexes.md         always-active rules (injected into every session)
 knowledge/templates/          boilerplate texts (Jira comment, prod announcement, MR description, daily, message Teams…)
