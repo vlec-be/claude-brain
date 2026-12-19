@@ -67,7 +67,7 @@ No moving to the next step until I am actually using the previous one.
 **Guardrails**
 
 - Nothing inside project repos: everything goes under `~/.brain` or `~/.claude` (including plans, reviews, working files).
-- No Jira comment, worklog, merge, push to a shared branch, or deployment without my explicit "ok" in the same message. Never write to prod.
+- No Jira comment, worklog, merge, push to a shared branch, or deployment without my explicit approval ("OK", "Go!", "Do it!", ...) in the same message. Never write to production.
 - Always check the real status (Jira, GitLab) before stating a status; the brain may be outdated.
 - Database access: read-only, and only with my agreement.
 - `unittest` (stdlib) tests for the CLI, especially ticket and journal file parsing. Atomic file writes. Journal never rewritten.
