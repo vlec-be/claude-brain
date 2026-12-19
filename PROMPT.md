@@ -4,7 +4,7 @@ I want to build myself a complete "brain": a personal memory shared across all m
 
 **What it is**
 
-- A `~/.brain` folder, in local git, with no remote, and no secrets whatsoever. Read and written by all my Claude sessions (WSL and Windows).
+- A `~/.brain` folder, in local git, with no remote, and no secrets whatsoever. Read and written by all my Claude sessions (on Windows: in or outside WSL).
 - A `brain` CLI (Python stdlib only, symlinked from `~/.local/bin`). Sessions write facts to it instead of keeping them in their context.
 - Claude Code hooks in `~/.claude/settings.json`:
    - `SessionStart`: injects my reflexes, the current project, and the current ticket file. The ticket is detected from the git branch, then the folder, then the tmux session name.
