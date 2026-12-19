@@ -80,4 +80,4 @@ Start with question 1.
 
 ## What to change
 
-- Adapt `:colleague_name` value.
+- You can obviously build your _brain_ without modeling it on a specific colleague. Otherwise just adapt `:colleague_name` value.
